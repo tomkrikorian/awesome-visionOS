@@ -317,6 +317,7 @@ A curated list of resources for developers building visionOS apps, spatial inter
 - [AugmenosCode](https://github.com/augmenos/AugmenosCode) — Showcases visionOS capabilities through an educational open-source app.
 - [openimmersive](https://github.com/acuteimmersive/openimmersive) — Plays open immersive video content on Apple Vision Pro.
 - [pISSStream](https://github.com/Jaennaet/pISSStream?tab=readme-ov-file#visionos) — Visualizes International Space Station waste-tank telemetry in immersive 3D.
+- [Create](https://github.com/100visionapps/create-visionos) — Implements a full 3D painting app in Swift and Metal with CompositorServices rendering and hand, stylus and controller input.
 
 #### Examples
 
